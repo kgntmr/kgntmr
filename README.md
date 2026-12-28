@@ -18,4 +18,4 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="section5-light.svg"><img width="100%" src="section5.svg" alt="Connect"></picture>
 
-[LinkedIn ↗](https://www.linkedin.com/in/kagan-timur/)　 · 　[Website ↗](https://komodoworks.com/)　 · 　[Research ↗](https://arc.cct.ie/ict/59/)　 · 　[Email ↗](mailto:info@komodoworks.com)
+[<img src="icons/linkedin.svg" width="18" height="18" align="center" alt=""> LinkedIn ↗](https://www.linkedin.com/in/kagan-timur/)　 · 　[<img src="icons/website.svg" width="18" height="18" align="center" alt=""> Website ↗](https://komodoworks.com/)　 · 　[<img src="icons/research.svg" width="18" height="18" align="center" alt=""> Research ↗](https://arc.cct.ie/ict/59/)　 · 　[<img src="icons/email.svg" width="18" height="18" align="center" alt=""> Email ↗](mailto:info@komodoworks.com)
